@@ -63,5 +63,5 @@ class SampleData {
         for movie in Movie.sampleData {
             context.insert(movie)
         }
-    }
+}
 }

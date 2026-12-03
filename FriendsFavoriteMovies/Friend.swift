@@ -12,19 +12,22 @@ class Friend {
     /// The friend's display name.
     var name: String
 
+    var favoriteMovie: Movie?
+
     /// Creates a new friend with the given name.
     ///
     /// - Parameter name: The name of the friend.
-    init(name: String) {
+    init(name: String, favoriteMovie: Movie? = nil) {
         self.name = name
+        self.favoriteMovie = favoriteMovie
     }
 
     /// An array of premade friends used to populate previews and tests.
     static let sampleData = [
-        Friend(name: "Elena"),
-        Friend(name: "Graham"),
-        Friend(name: "Mayuri"),
-        Friend(name: "Rich"),
+        Friend(name: "Elena", favoriteMovie: Movie.sampleData[1]),
+        Friend(name: "Graham", favoriteMovie: Movie.sampleData[0]),
+        Friend(name: "Mayuri", favoriteMovie: Movie.sampleData[3]),
+        Friend(name: "Rich", favoriteMovie: Movie.sampleData[4]),
         Friend(name: "Rody"),
     ]
 }
